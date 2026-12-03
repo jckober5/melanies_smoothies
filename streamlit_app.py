@@ -51,4 +51,5 @@ if ingredients_list:
 url = "https://my.smoothiefroot.com/api/fruit/watermelon"
 
 smoothiefroot_response = requests.get(url) 
-st.text(smoothiefroot_response.json())
+# st.text(smoothiefroot_response.json())
+sf_df = st.dataframe(data=smoothiefroot_response.json(), use_container_width=True)
